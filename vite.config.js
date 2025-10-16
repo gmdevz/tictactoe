@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/odin-projects/Tictactoe/",
+  base: "/tictactoe/",
 });
